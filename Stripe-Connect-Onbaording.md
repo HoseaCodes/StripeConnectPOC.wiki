@@ -38,3 +38,5 @@ See [Identity Verification](https://docs.stripe.com/connect/identity-verificatio
 See [Handling API Verification](https://docs.stripe.com/connect/handling-api-verification)
 
 See [Required Verification Info](https://docs.stripe.com/connect/required-verification-information)
+
+See [Testing Verification](https://docs.stripe.com/connect/testing-verification)
