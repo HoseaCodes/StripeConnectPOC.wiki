@@ -34,5 +34,7 @@ Platform in a supported country: Platforms in Australia, Austria, Belgium, Brazi
 6. Vetting for fraud: Because your platform is responsible for losses incurred by Custom connected accounts, you must scrutinize all accounts that sign up via your platform for potential fraud. Refer to our [risk management best practices guide](https://docs.stripe.com/connect/risk-management/best-practices) for more information.
 
 See [Identity Verification](https://docs.stripe.com/connect/identity-verification)
+
 See [Handling API Verification](https://docs.stripe.com/connect/handling-api-verification)
+
 See [Required Verification Info](https://docs.stripe.com/connect/required-verification-information)
